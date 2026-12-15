@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&section=header&text=INFRASTRUCTURE%20AUTOMATION&fontSize=34&fontColor=ffffff&fontAlignY=38&desc=CLOUD%20%20%E2%80%A2%20%20TERRAFORM%20%20%E2%80%A2%20%20PIPELINE%20ENGINEERING&descSize=14&descAlignY=58&animation=twinkling&color=0:050816,18:a855f7,48:06b6d4,78:22d3ee,100:090b1a&stroke=a855f7&strokeWidth=2" width="100%" alt="INFRASTRUCTURE AUTOMATION"/>
+<img src="https://capsule-render.vercel.app/api?type=cylinder&height=245&section=header&text=INFRASTRUCTURE%20AUTOMATION&fontSize=32&fontColor=ffffff&fontAlignY=40&desc=CLOUD%20%E2%80%A2%20TERRAFORM%20%E2%80%A2%20PIPELINE%20ENGINEERING&descSize=13&descAlignY=60&animation=fadeIn&color=0:101027,35:6366f1,70:a855f7,100:22d3ee&stroke=6366f1&strokeWidth=1" width="100%" alt="INFRASTRUCTURE AUTOMATION"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=900&color=a855f7&center=true&vCenter=true&width=760&lines=CLOUD%20%20%E2%80%A2%20%20TERRAFORM%20%20%E2%80%A2%20%20PIPELINE%20ENGINEERING" alt="Animated project tagline"/>
-
-[![GitHub](https://img.shields.io/badge/OPEN%20SOURCE-0B1020?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rahulbonkur/terraform-jenkins) [![Profile](https://img.shields.io/badge/ENGINEER-RAHUL%20BONKUR-111827?style=for-the-badge&logo=github&logoColor=a855f7)](https://github.com/rahulbonkur)
+[![SOURCE](https://img.shields.io/badge/SOURCE%20CODE-0b1020?style=for-the-badge&logo=github&logoColor=22d3ee)](https://github.com/rahulbonkur/terraform-jenkins) &nbsp; [![ENGINEER](https://img.shields.io/badge/ENGINEER-RAHUL%20BONKUR-111827?style=for-the-badge&logo=github&logoColor=6366f1)](https://github.com/rahulbonkur)
 
 </div>
 
