@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/project-cover.svg" width="100%" alt="INFRASTRUCTURE / AUTOMATION — INFRASTRUCTURE AS CODE"/>
+<img src="./assets/project-cover.gif" width="100%" alt="INFRASTRUCTURE / AUTOMATION — INFRASTRUCTURE AS CODE"/>
 
 [ PROJECT OVERVIEW ](./) &nbsp; · &nbsp; [ SOURCE CODE ](https://github.com/rahulbonkur/terraform-jenkins) &nbsp; · &nbsp; [ AUTHOR ](https://github.com/rahulbonkur)
 
@@ -99,6 +99,6 @@ Maintained by **Rahul Bonkur**.
 
 <div align="center">
 
-<img src="./assets/project-footer.svg" width="100%" alt="INFRASTRUCTURE AS CODE footer"/>
+<img src="./assets/project-footer.gif" width="100%" alt="INFRASTRUCTURE AS CODE footer"/>
 
 </div>
