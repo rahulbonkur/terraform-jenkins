@@ -1,12 +1,8 @@
 <div align="center">
 
-![INFRASTRUCTURE AS CODE](https://img.shields.io/badge/INFRASTRUCTURE%2520%2F%252005-4F46E5?style=flat-square&labelColor=111827)
+<img src="./assets/project-cover.svg" width="100%" alt="INFRASTRUCTURE / AUTOMATION — INFRASTRUCTURE AS CODE"/>
 
-# AWS Infrastructure Automation
-
-**TERRAFORM  ·  JENKINS  ·  NETWORKING**
-
-[Overview](#) &nbsp;·&nbsp; [Source code](https://github.com/rahulbonkur/terraform-jenkins) &nbsp;·&nbsp; [Author](https://github.com/rahulbonkur)
+[ PROJECT OVERVIEW ](./) &nbsp; · &nbsp; [ SOURCE CODE ](https://github.com/rahulbonkur/terraform-jenkins) &nbsp; · &nbsp; [ AUTHOR ](https://github.com/rahulbonkur)
 
 </div>
 
@@ -97,3 +93,12 @@ terraform destroy
 
 ---
 Maintained by **Rahul Bonkur**.
+
+
+---
+
+<div align="center">
+
+<img src="./assets/project-footer.svg" width="100%" alt="INFRASTRUCTURE AS CODE footer"/>
+
+</div>
