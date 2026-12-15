@@ -1,8 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=cylinder&height=245&section=header&text=INFRASTRUCTURE%20AUTOMATION&fontSize=32&fontColor=ffffff&fontAlignY=40&desc=CLOUD%20%E2%80%A2%20TERRAFORM%20%E2%80%A2%20PIPELINE%20ENGINEERING&descSize=13&descAlignY=60&animation=fadeIn&color=0:101027,35:6366f1,70:a855f7,100:22d3ee&stroke=6366f1&strokeWidth=1" width="100%" alt="INFRASTRUCTURE AUTOMATION"/>
+![INFRASTRUCTURE AS CODE](https://img.shields.io/badge/INFRASTRUCTURE%2520%2F%252005-4F46E5?style=flat-square&labelColor=111827)
 
-[![SOURCE](https://img.shields.io/badge/SOURCE%20CODE-0b1020?style=for-the-badge&logo=github&logoColor=22d3ee)](https://github.com/rahulbonkur/terraform-jenkins) &nbsp; [![ENGINEER](https://img.shields.io/badge/ENGINEER-RAHUL%20BONKUR-111827?style=for-the-badge&logo=github&logoColor=6366f1)](https://github.com/rahulbonkur)
+# AWS Infrastructure Automation
+
+**TERRAFORM  ·  JENKINS  ·  NETWORKING**
+
+[Overview](#) &nbsp;·&nbsp; [Source code](https://github.com/rahulbonkur/terraform-jenkins) &nbsp;·&nbsp; [Author](https://github.com/rahulbonkur)
 
 </div>
 
